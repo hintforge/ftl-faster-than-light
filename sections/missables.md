@@ -24,7 +24,7 @@ _source: P1 deep-research cascade 2026-06-02 (ftl.fandom.com Crystal Cruiser + e
 - **Shortcut:** Rock Cruiser Type C (Tektite) or a previously-unlocked Crystal Cruiser starts with Crystal crew (skips Steps 1-2; still need to find Ancient device, with no quest marker unless Ruwen specifically).
 - [Confirmed: 5 sources; P2 occurrence % from wiki datamining]
 
-## Per-run ship-unlock opportunities (not flagged missable in P1, but run-bound)
+## Per-run ship-unlock opportunities (not flagged missable, but run-bound)
 
 These unlocks are permanent once earned, but each requires a specific sector type / event to appear in the run:
 - **Stealth Cruiser** -- Engi fleet discussion (Engi Homeworlds, needs Engi crew).

@@ -1,7 +1,7 @@
 # FTL: Faster Than Light -- Mechanics
 
 **status:** research-integrated
-**last_reconciled:** 2026-06-02
+**last_reconciled:** 2026-12-25
 
 Cross-system dependency density: HIGH. FTL's systems interact deeply -- power allocation competes across all systems; weapon types interact (ion drains shields enabling other weapons); crew skill affects system efficiency; fire/breach propagate through rooms; boarding vs. weapon strategies compete for the same power budget.
 
@@ -169,7 +169,7 @@ Blue Options are FTL's lock-and-key event system: ~143 events offer an additiona
 | Key (crew) | Event | Blue outcome |
 |---|---|---|
 | **Engi** | Engi fleet discussion (Engi Homeworlds) | Stealth Cruiser unlock |
-| **Mantis** | Legendary thief KazaaakplethKilik (Mantis Homeworlds) | Mantis Cruiser unlock |
+| **Mantis** | Legendary thief KazaaakplethKilik (Mantis Homeworlds) | Hails him; the same fight follows. Not needed for the Mantis Cruiser |
 | **Slug** | Slug Home Nebula surrender | Slug Cruiser unlock |
 
 `spoiler: late-game · enemy-tier: 0 · puzzle-tier: 0` — Crystal sector access:
@@ -219,8 +219,9 @@ Blue Options are FTL's lock-and-key event system: ~143 events offer an additiona
 
 | Key (system) | Event | Blue outcome |
 |---|---|---|
-| **Clone Bay** or **Door System (lvl 2-3)** | KazaaakplethKilik (Mantis Homeworlds) | Mantis Cruiser unlock path |
-| **Crew Teleporter (lvl 2+)** | KazaaakplethKilik; Crystalline cache | Ship unlock / Crystal loot |
+| **Crew Teleporter (any level)** or **Sensors (lvl 3)** | KazaaakplethKilik (Mantis Homeworlds), after his crew is dead | Finds him alive: step 1 of the Mantis Cruiser unlock |
+| **Medbay** or **Clone Bay (lvl 2+)** | KazaaakplethKilik, right after step 1 | Saves him: Mantis Cruiser unlock |
+| **Crew Teleporter (lvl 2+)** | Crystalline cache | Crystal loot |
 
 ### Weapon and drone keys
 

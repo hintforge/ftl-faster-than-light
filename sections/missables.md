@@ -1,7 +1,7 @@
 # Sections -- Missables
 
 **status:** research-integrated
-**last_reconciled:** 2026-06-02 (P2 exact event detail added)
+**last_reconciled:** 2026-12-25
 
 Aggregated catalog of missable content -- "what am I about to lose if I leave this section?" -- built from every `missable: yes` overlay claim in the corpus. Per-run opportunities are noted; FTL is a roguelike, so most "misses" cost the current run, not permanent progress, **except** the Crystal Cruiser unlock (a permanent unlock that can be lost for the run if the chain breaks).
 
@@ -28,7 +28,7 @@ _source: P1 deep-research cascade 2026-06-02 (ftl.fandom.com Crystal Cruiser + e
 
 These unlocks are permanent once earned, but each requires a specific sector type / event to appear in the run:
 - **Stealth Cruiser** -- Engi fleet discussion (Engi Homeworlds, needs Engi crew).
-- **Mantis Cruiser** -- spare KazaaakplethKilik (Mantis Homeworlds, needs Mantis crew + Lv2 Medbay).
+- **Mantis Cruiser** -- save KazaaakplethKilik (Mantis Homeworlds, needs a Teleporter or Lv3 Sensors, plus a Lv2 Medbay or Clone Bay) or beat the Flagship with the Zoltan Cruiser. Steps: `factions/mantis.md`.
 - **Federation Cruiser** -- Rebel shipyard (Rebel Stronghold) or beat Flagship w/ Engi.
 - **Zoltan Cruiser** -- Zoltan peace event.
 

@@ -1,7 +1,7 @@
 # FTL: Faster Than Light -- Ships & Builds
 
 **status:** research-integrated
-**last_reconciled:** 2026-06-02
+**last_reconciled:** 2026-12-25
 
 Ship roster, layout/unlock conditions, and starting loadouts. Build-archetype strategy (weapon / drone / boarding / hybrid) lives in `mechanics.md` ("Builds / loadouts").
 
@@ -23,7 +23,7 @@ _source: P1 deep-research cascade 2026-06-02 (ftl.fandom.com ship pages + Steam 
 | Stealth | Engi fleet discussion event (Engi crew, Engi Homeworlds) | Mini Beam + Dual Lasers; no shields; Long-Range Scanners + cloak | `engi` (faction) |
 <!-- SEQ-001: Engi crew + Engi Homeworlds (not Controlled) required. See `../dependencies.md` SEQ-001. -->
 | Zoltan | Zoltan peace event -- hail, choose "without war" then "no bloodshed" | Halberd Beam + Ion Blast; 3 Zoltan; Zoltan Shield | `zoltan` (faction) |
-| Mantis | Spare KazaaakplethKilik (Mantis Homeworlds; Mantis crew + Lv2 Medbay) | Small Bomb + Basic Laser; teleporter; Mantis crew | `mantis` (faction) |
+| Mantis | Save KazaaakplethKilik (Mantis Homeworlds; Teleporter or Lv3 Sensors, plus Lv2 Medbay or Clone Bay), or beat the Flagship with the Zoltan Cruiser | Small Bomb + Basic Laser; teleporter; Mantis crew | `mantis` (faction) |
 | Slug | Slug unlock event | Dual Lasers + Breach Bomb I (AE) | `slug` (faction) |
 | Rock | Rock unlock quest (survive solar flare, escort) | 2× Heavy Laser + Artemis; missile-heavy | `rock` (faction) |
 | Crystal | Crystal chain (see below) OR beat Flagship w/ all A+B (excl. Lanius) | Crystal Burst I + Heavy Crystal I; Crystal Vengeance | `crystal` (crew) |

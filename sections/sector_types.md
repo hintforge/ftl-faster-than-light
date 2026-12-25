@@ -1,7 +1,7 @@
 # FTL: Faster Than Light -- Sector Type Notes
 
 **status:** research-integrated
-**last_reconciled:** 2026-06-02 (P2 beacon distribution + hazard data added)
+**last_reconciled:** 2026-12-25
 
 FTL is procedural -- there is no fixed sector sequence -- but **sector types** appear in known positional windows and carry consistent event pools. This file holds per-sector-type event/behavior notes. The canonical sector-type list, positional windows, and zone-graph mechanics live in `architecture_manifest.md` and `mechanics.md`; per-sector navigation traversal patterns and the Blue Options table are a P2 target.
 
@@ -37,7 +37,7 @@ Recurs / once at 3+. Green but very dangerous.
 
 ## mantis_controlled / mantis_homeworlds
 Recurs / once at 3+. Red, frequent boarding.
-- `spoiler: progression` -- Mantis **Homeworlds** hosts **Legendary thief KazaaakplethKilik**; with a Mantis crew + Lv2 Medbay, crew-kill then spare/heal him to unlock the **Mantis Cruiser**. See `factions/mantis.md`. [Confirmed: 3 sources]
+- `spoiler: progression` -- Mantis **Homeworlds** hosts **Legendary thief KazaaakplethKilik**; kill his crew without destroying the ship, then save him (Teleporter or Lv3 Sensors, plus Lv2 Medbay or Clone Bay) to unlock the **Mantis Cruiser**. Steps: `factions/mantis.md`. [Single source -- verify · class:community-wiki]
 - `spoiler: progression` (enemy-tier 1) -- Mantis ships often carry an Engi (slave) crew; enemy AI may teleport the Engi onto your ship and leave Mantis on repair. [Confirmed: 2 sources]
 - `spoiler: none` (build) -- Door upgrades + Mantis/Rock defenders; venting rooms defeats boarders; weak for fragile crews (Zoltan).
 - `spoiler: none` (P2 beacon distribution) -- Approx. 1-2 stores, 6-7 hostile, 2-3 empty. Lowest store count of major sectors; scrap-thin. [Confirmed: wiki datamining]

@@ -6,7 +6,7 @@
 **entity-hidden:** no
 **first-encounter-zone:** mantis_controlled
 **status:** research-integrated
-**last_reconciled:** 2026-06-02
+**last_reconciled:** 2026-12-25
 
 ## Current status
 Best boarder and defender; poor firefighter/repairer. Recruited from Mantis sectors (rarity 1).
@@ -19,7 +19,7 @@ Best boarder and defender; poor firefighter/repairer. Recruited from Mantis sect
 - [Confirmed: datamining + 2 sources]
 
 ## Recruitment / Access
-Mantis Controlled / Mantis Homeworlds sectors; slaver events. Sparing the legendary thief **KazaaakplethKilik** in Mantis Homeworlds (with a Mantis crew + Lv2 Medbay) unlocks the **Mantis Cruiser** -- see `factions/mantis.md` and `items/builds.md`.
+Mantis Controlled / Mantis Homeworlds sectors; slaver events. Saving the legendary thief **KazaaakplethKilik** in Mantis Homeworlds unlocks the **Mantis Cruiser**; no Mantis crew member is needed -- see `factions/mantis.md` for what is.
 
 ## See also
 - `factions/mantis.md`; `mechanics.md` → Crew combat & boarding.

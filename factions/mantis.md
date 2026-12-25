@@ -15,10 +15,10 @@ Aggressive insectoid faction; frequently hostile and boarding-heavy. Distinct fr
   1. A **Crew Teleporter** (any level) or **Sensors level 3**, to find him alive on his ship.
   2. A **Medbay or Clone Bay at level 2 or higher**, to save him.
 - Steps: kill his whole crew **without destroying the ship**, pick the Teleporter or Sensors option, then the Medbay or Clone Bay option, and accept his offer. He also joins you as a fully trained Mantis, with scrap, the Mantis Pheromones augment and a quest marker.
-- A Mantis crew member is **not** needed: it only adds an option to hail him, and the same fight follows.
+- A Mantis crew member is **not** needed: it only adds an option to hail him, and the same fight follows. The one use of that option: on the Federation Cruiser it counts toward the Diplomatic Immunity achievement.
 - Missing a system? Jump away from the beacon, buy or upgrade it, and come back.
 - The other way to unlock the ship: beat the Rebel Flagship with the Zoltan Cruiser.
-- _source: https://ftl.fandom.com/wiki/Legendary_thief_KazaaakplethKilik (the event's own text, `MANTIS_NAMED_THIEF`) and https://ftl.fandom.com/wiki/The_Mantis_Cruiser , read 2026-12-25 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ — [Single source -- verify · class:community-wiki]
+- _source: https://ftl.fandom.com/wiki/Legendary_thief_KazaaakplethKilik (the event's own text, `MANTIS_NAMED_THIEF`) and https://ftl.fandom.com/wiki/The_Mantis_Cruiser and https://ftl.fandom.com/wiki/Blue_Options , read 2026-12-25 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ — [Single source -- verify · class:community-wiki]
 
 ## Combat / disposition
 > `spoiler: progression` · enemy-tier 1 (gated; available on request).
